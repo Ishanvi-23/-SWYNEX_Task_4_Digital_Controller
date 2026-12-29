@@ -1,11 +1,38 @@
 # -SWYNEX_Task_4_Digital_Controller
 TASK 4 — DOCUMENT TIMING AND RESULTS
+Project Overview
+
+This project documents the timing assumptions and functional results of a simulated digital controller.
+
 Project: Digital Controller (Simulated)
 Input: practice-data.csv (16 records, 6 fields)
 Working output: task4_working_output.csv
 Validation: task4_validation_results.csv
 Waveform: task4_timing_waveform.png
 Report: task4_simulation_report.pdf
+
+Work Completed
+
+Analyzed the supplied practice dataset.
+Developed the functional logic.
+Generated working output.
+Prepared timing waveform documentation.
+Performed three validation tests.
+Prepared the simulation report.
+
+Tools Used
+
+Python
+CSV
+GitHub
+
+Deliverables
+
+Simulation Report
+Working Output
+Validation Results
+Timing Waveform
+Original Practice Dataset
 
 LOGIC INFERRED FROM SUPPLIED PRACTICE DATA
 output = NOT(reset) AND enable AND input_a AND input_b.
@@ -34,3 +61,7 @@ LIMITATIONS
 This is a functional, truth-table-based simulation/documentation exercise. No HDL, clock input,
 propagation-delay measurement, gate-level simulation, FPGA/ASIC implementation, or physical signoff
 was supplied or performed. The 5 ns delay and vector intervals are assumptions for visualization only.
+
+Conclusion
+
+The project demonstrates functional validation and documentation of a simulated digital controller. Timing values are illustrative assumptions, not measured hardware results.
