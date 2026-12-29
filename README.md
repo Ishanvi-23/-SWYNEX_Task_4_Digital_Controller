@@ -21,13 +21,11 @@ Performed three validation tests.
 Prepared the simulation report.
 
 Tools Used
-
 Python
 CSV
 GitHub
 
 Deliverables
-
 Simulation Report
 Working Output
 Validation Results
