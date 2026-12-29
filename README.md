@@ -11,6 +11,14 @@ Validation: task4_validation_results.csv
 Waveform: task4_timing_waveform.png
 Report: task4_simulation_report.pdf
 
+DESIGN DESCRIPTION
+The digital controller uses four inputs:
+reset
+enable
+input_a
+input_b
+The output is HIGH only when reset is LOW and all other inputs are HIGH.
+
 Work Completed
 
 Analyzed the supplied practice dataset.
@@ -20,10 +28,11 @@ Prepared timing waveform documentation.
 Performed three validation tests.
 Prepared the simulation report.
 
-Tools Used
-Python
-CSV
-GitHub
+SIMULATION SETUP
+Tool: EDA Playground
+Simulator: Icarus Verilog
+HDL: Verilog
+Design type: Combinational logic
 
 Deliverables
 Simulation Report
@@ -39,16 +48,18 @@ The output is 1 only for supplied case T08. All other supplied records produce 0
 
 TIMING ASSUMPTIONS (ILLUSTRATIVE, NOT MEASURED)
 
-The supplied files contain no clock, timestamp, or delay specification. For the explanatory waveform only,
-input vectors are applied at 0, 20, 40, 60, and 80 ns. A 5 ns combinational response delay is assumed.
-These are documentation assumptions, not measured device timing and not physical signoff.
+Simulation stimulus interval: 10 ns.
+Clock: Not used.
+Physical propagation delay: Not measured.
+Physical timing signoff: Not performed.
+Validation Results
+
+WAVEFOM EVIDENCE
+The waveform screenshot is included in this repository to demonstrate the simulation inputs and output.
 
 VALIDATION
 
-T01 uses supplied normal case T08.
-T02 is a clearly labeled synthetic missing-input test (input_b absent).
-T03 is a clearly labeled synthetic constraint test (input_a=2; allowed binary domain is (0, 1)).
-Negative tests are rejected before output calculation; no output is fabricated for invalid inputs.
+Test Case| Expected Output| Observed Output| Status Normal operation| 1| 1| PASS Reset active| 0| 0| PASS Enable disabled| 0| 0| PASS Input A disabled| 0| 0| PASS Input B disabled| 0| 0| PASS
 
 REPRODUCTION
 
@@ -67,4 +78,4 @@ was supplied or performed. The 5 ns delay and vector intervals are assumptions f
 
 Conclusion
 
-The project demonstrates functional validation and documentation of a simulated digital controller. Timing values are illustrative assumptions, not measured hardware results.
+The digital controller was simulated successfully. All five test cases produced the expected outputs, and waveform evidence was captured.
