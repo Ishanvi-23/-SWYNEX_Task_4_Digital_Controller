@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal operation,1,1,PASS,waveform_evidence.png
+T02,Reset active,0,0,PASS,waveform_evidence.png
+T03,Enable disabled,0,0,PASS,waveform_evidence.png
+T04,Input A disabled,0,0,PASS,waveform_evidence.png
+T05,Input B disabled,0,0,PASS,waveform_evidence.png
