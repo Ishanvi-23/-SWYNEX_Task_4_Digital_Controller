@@ -54,6 +54,7 @@ Physical propagation delay: Not measured.
 Physical timing signoff: Not performed.
 Validation Results
 
+
 WAVEFOM EVIDENCE
 The waveform screenshot is included in this repository to demonstrate the simulation inputs and output.
 
